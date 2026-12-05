@@ -109,29 +109,31 @@ _Tools & Platforms_
 
 > One project at a time. Build, ship, repeat. Tracking every commit.
 
+📋 **Full 100-project plan:** [ROADMAP.md](ROADMAP.md)
+
 | Phase | Focus | Range | Status |
 |-------|-------|-------|--------|
-| 🟢 **Phase 1** | Foundations — Warm Up | #01 – #20 | `In Progress` |
-| 🟡 **Phase 2** | Building Up — Real Projects | #21 – #40 | `In Progress` |
-| ⬜ **Phase 3** | AI-Powered Projects | #41 – #60 | `Upcoming` |
+| 🟢 **Phase 1** | Foundations — Warm Up | #01 – #20 | `Shipped` |
+| 🟢 **Phase 2** | Building Up — Real Projects | #21 – #40 | `Shipped` |
+| 🟡 **Phase 3** | AI-Powered Projects | #41 – #60 | `Up Next` |
 | ⬜ **Phase 4** | Full Stack & Impact | #61 – #80 | `Upcoming` |
 | ⬜ **Phase 5** | Flagship & Portfolio-Level | #81 – #100 | `Upcoming` |
 
-`▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░` &nbsp; **23 / 100 shipped**
+`▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` &nbsp; **40 / 100 shipped**
 
 ### Recent Builds
 | # | Project | Stack | What it does |
 |---|---------|-------|-------------|
-| 23 | [social-media-bot](https://github.com/Manzi-ol/social-media-bot) | Python · Flask | Instagram & TikTok automation via official APIs |
-| 22 | [image-watermarker](https://github.com/Manzi-ol/image-watermarker) | Python · Pillow | Batch watermark photos with text or logo |
-| 21 | [news-aggregator](https://github.com/Manzi-ol/news-aggregator) | Python | RSS headlines from multiple sources |
-| 20 | [todo-rest-api](https://github.com/Manzi-ol/todo-rest-api) | Python · Flask · SQLite | Full CRUD REST API |
-| 19 | [crypto-tracker](https://github.com/Manzi-ol/crypto-tracker) | Python | Live prices via CoinGecko, CSV export |
-| 18 | [url-shortener](https://github.com/Manzi-ol/url-shortener) | Python · Flask | Short links with click analytics |
-| 17 | [weather-dashboard](https://github.com/Manzi-ol/weather-dashboard) | Python | Current weather + 5-step forecast |
-| 16 | [file-organizer](https://github.com/Manzi-ol/file-organizer) | Python | Auto-sort downloads by file type |
-| 15 | [pomodoro-timer](https://github.com/Manzi-ol/pomodoro-timer) | Python | Focus timer with live progress bar |
-| 14 | [password-generator](https://github.com/Manzi-ol/password-generator) | Python | Cryptographic passwords + strength check |
+| 40 | [link-in-bio](https://github.com/Manzi-ol/link-in-bio) | Python · Flask · SQLite | Self-hosted link page with click analytics |
+| 39 | [invoice-generator](https://github.com/Manzi-ol/invoice-generator) | Python · Flask · ReportLab | Invoice manager that builds PDFs |
+| 38 | [uptime-monitor](https://github.com/Manzi-ol/uptime-monitor) | Python | Uptime checks with webhook alerts |
+| 37 | [blog-engine](https://github.com/Manzi-ol/blog-engine) | Python · Flask · Markdown | File-based blog with tags and RSS |
+| 36 | [chat-app](https://github.com/Manzi-ol/chat-app) | Node.js · WebSocket | Realtime chat rooms |
+| 35 | [poll-app](https://github.com/Manzi-ol/poll-app) | Python · Flask · SQLite | Polls with one vote per session |
+| 34 | [file-share](https://github.com/Manzi-ol/file-share) | Python · Flask | Expiring file download links |
+| 33 | [bookmark-manager](https://github.com/Manzi-ol/bookmark-manager) | Python · Flask · SQLite | Tags, search and favourites |
+| 32 | [habit-tracker](https://github.com/Manzi-ol/habit-tracker) | React · localStorage | Streaks and a seven-day grid |
+| 31 | [password-vault](https://github.com/Manzi-ol/password-vault) | Python · Flask · Fernet | Encrypted local password vault |
 
 ---
 
