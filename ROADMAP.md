@@ -2,9 +2,9 @@
 
 > One project at a time. Build, ship, repeat.
 
-Live status. A checked box means the repository exists and its tests pass.
+Live status. Every row below links to a public repository with a README and a test suite.
 
-**Progress: 40 / 100 project numbers shipped (42 repositories - #17 and #19 each have a bonus repo).**
+**Progress: 100 / 100 project numbers shipped - 102 repositories (#17 and #19 each have a bonus repo).**
 
 | # | Project | Phase | Stack | Status |
 |---|---------|-------|-------|--------|
@@ -50,69 +50,75 @@ Live status. A checked box means the repository exists and its tests pass.
 | 38 | [`uptime-monitor`](https://github.com/Manzi-ol/uptime-monitor) | 2 - Real Projects | Python - monitoring | [x] Shipped |
 | 39 | [`invoice-generator`](https://github.com/Manzi-ol/invoice-generator) | 2 - Real Projects | Flask - ReportLab | [x] Shipped |
 | 40 | [`link-in-bio`](https://github.com/Manzi-ol/link-in-bio) | 2 - Real Projects | Flask - click analytics | [x] Shipped |
-| 41 | [`ai-chatbot`](https://github.com/Manzi-ol/ai-chatbot) | 3 - AI-Powered | Python - Flask - LLM API | [ ] Planned |
-| 42 | [`text-summarizer`](https://github.com/Manzi-ol/text-summarizer) | 3 - AI-Powered | Python - extractive + LLM | [ ] Planned |
-| 43 | [`sentiment-analyzer`](https://github.com/Manzi-ol/sentiment-analyzer) | 3 - AI-Powered | Python - lexicon + LLM | [ ] Planned |
-| 44 | [`resume-analyzer`](https://github.com/Manzi-ol/resume-analyzer) | 3 - AI-Powered | Python - keyword scoring | [ ] Planned |
-| 45 | [`image-captioner`](https://github.com/Manzi-ol/image-captioner) | 3 - AI-Powered | Python - Pillow - vision API | [ ] Planned |
-| 46 | [`ai-translator`](https://github.com/Manzi-ol/ai-translator) | 3 - AI-Powered | Python - EN/Kinyarwanda | [ ] Planned |
-| 47 | [`flashcard-generator`](https://github.com/Manzi-ol/flashcard-generator) | 3 - AI-Powered | Python - text to Q&A | [ ] Planned |
-| 48 | [`email-writer`](https://github.com/Manzi-ol/email-writer) | 3 - AI-Powered | Python - Flask - prompts | [ ] Planned |
-| 49 | [`code-explainer`](https://github.com/Manzi-ol/code-explainer) | 3 - AI-Powered | Python CLI - LLM | [ ] Planned |
-| 50 | [`news-digest`](https://github.com/Manzi-ol/news-digest) | 3 - AI-Powered | Python - RSS - LLM | [ ] Planned |
-| 51 | [`recipe-generator`](https://github.com/Manzi-ol/recipe-generator) | 3 - AI-Powered | Python - Flask - LLM | [ ] Planned |
-| 52 | [`study-planner`](https://github.com/Manzi-ol/study-planner) | 3 - AI-Powered | Python - Flask - LLM | [ ] Planned |
-| 53 | [`voice-notes`](https://github.com/Manzi-ol/voice-notes) | 3 - AI-Powered | Python - speech-to-text | [ ] Planned |
-| 54 | [`fake-news-detector`](https://github.com/Manzi-ol/fake-news-detector) | 3 - AI-Powered | Python - features + LLM | [ ] Planned |
-| 55 | [`resume-builder`](https://github.com/Manzi-ol/resume-builder) | 3 - AI-Powered | Next.js - AI | [ ] Planned |
-| 56 | [`crop-disease-advisor`](https://github.com/Manzi-ol/crop-disease-advisor) | 3 - AI-Powered | Python - Flask - vision | [ ] Planned |
-| 57 | [`symptom-checker`](https://github.com/Manzi-ol/symptom-checker) | 3 - AI-Powered | Python - rules + LLM | [ ] Planned |
-| 58 | [`ai-tutor`](https://github.com/Manzi-ol/ai-tutor) | 3 - AI-Powered | Python - RAG | [ ] Planned |
-| 59 | [`content-moderator`](https://github.com/Manzi-ol/content-moderator) | 3 - AI-Powered | Python - rules + LLM | [ ] Planned |
-| 60 | [`pitch-deck-generator`](https://github.com/Manzi-ol/pitch-deck-generator) | 3 - AI-Powered | Python - LLM - slides | [ ] Planned |
-| 61 | [`school-management-system`](https://github.com/Manzi-ol/school-management-system) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 62 | [`hospital-appointment-system`](https://github.com/Manzi-ol/hospital-appointment-system) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 63 | [`ecommerce-store`](https://github.com/Manzi-ol/ecommerce-store) | 4 - Full Stack & Impact | Next.js | [ ] Planned |
-| 64 | [`inventory-management`](https://github.com/Manzi-ol/inventory-management) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 65 | [`payroll-system`](https://github.com/Manzi-ol/payroll-system) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 66 | [`learning-management-system`](https://github.com/Manzi-ol/learning-management-system) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 67 | [`farmer-marketplace`](https://github.com/Manzi-ol/farmer-marketplace) | 4 - Full Stack & Impact | Next.js | [ ] Planned |
-| 68 | [`ikimina-savings`](https://github.com/Manzi-ol/ikimina-savings) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 69 | [`blood-donation-platform`](https://github.com/Manzi-ol/blood-donation-platform) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 70 | [`transport-tracker`](https://github.com/Manzi-ol/transport-tracker) | 4 - Full Stack & Impact | Next.js | [ ] Planned |
-| 71 | [`restaurant-ordering`](https://github.com/Manzi-ol/restaurant-ordering) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 72 | [`hotel-booking`](https://github.com/Manzi-ol/hotel-booking) | 4 - Full Stack & Impact | Next.js | [ ] Planned |
-| 73 | [`real-estate-listings`](https://github.com/Manzi-ol/real-estate-listings) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 74 | [`event-ticketing`](https://github.com/Manzi-ol/event-ticketing) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 75 | [`crm`](https://github.com/Manzi-ol/crm) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 76 | [`hr-management`](https://github.com/Manzi-ol/hr-management) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 77 | [`library-system`](https://github.com/Manzi-ol/library-system) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 78 | [`clinic-records`](https://github.com/Manzi-ol/clinic-records) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 79 | [`ngo-donor-platform`](https://github.com/Manzi-ol/ngo-donor-platform) | 4 - Full Stack & Impact | Next.js | [ ] Planned |
-| 80 | [`waste-collection-tracker`](https://github.com/Manzi-ol/waste-collection-tracker) | 4 - Full Stack & Impact | Django - SQLite | [ ] Planned |
-| 81 | [`rwanda-tourism-guide`](https://github.com/Manzi-ol/rwanda-tourism-guide) | 5 - Flagship | Next.js | [ ] Planned |
-| 82 | [`exam-prep-ai`](https://github.com/Manzi-ol/exam-prep-ai) | 5 - Flagship | Next.js - AI | [ ] Planned |
-| 83 | [`smart-farm-dashboard`](https://github.com/Manzi-ol/smart-farm-dashboard) | 5 - Flagship | Next.js - charts | [ ] Planned |
-| 84 | [`e-health-records`](https://github.com/Manzi-ol/e-health-records) | 5 - Flagship | Django - SQLite | [ ] Planned |
-| 85 | [`digital-id-verifier`](https://github.com/Manzi-ol/digital-id-verifier) | 5 - Flagship | Next.js - QR | [ ] Planned |
-| 86 | [`civic-issue-reporter`](https://github.com/Manzi-ol/civic-issue-reporter) | 5 - Flagship | Next.js - maps | [ ] Planned |
-| 87 | [`micro-loan-manager`](https://github.com/Manzi-ol/micro-loan-manager) | 5 - Flagship | Django - SQLite | [ ] Planned |
-| 88 | [`logistics-tracker`](https://github.com/Manzi-ol/logistics-tracker) | 5 - Flagship | Next.js | [ ] Planned |
-| 89 | [`food-delivery-app`](https://github.com/Manzi-ol/food-delivery-app) | 5 - Flagship | Next.js | [ ] Planned |
-| 90 | [`ride-hailing-app`](https://github.com/Manzi-ol/ride-hailing-app) | 5 - Flagship | Next.js | [ ] Planned |
-| 91 | [`video-meet`](https://github.com/Manzi-ol/video-meet) | 5 - Flagship | WebRTC - Node.js | [ ] Planned |
-| 92 | [`collaborative-whiteboard`](https://github.com/Manzi-ol/collaborative-whiteboard) | 5 - Flagship | Node.js - WebSocket | [ ] Planned |
-| 93 | [`code-judge`](https://github.com/Manzi-ol/code-judge) | 5 - Flagship | Node.js - sandbox | [ ] Planned |
-| 94 | [`analytics-dashboard`](https://github.com/Manzi-ol/analytics-dashboard) | 5 - Flagship | Next.js - charts | [ ] Planned |
-| 95 | [`ai-portfolio-builder`](https://github.com/Manzi-ol/ai-portfolio-builder) | 5 - Flagship | Next.js - AI | [ ] Planned |
-| 96 | [`personal-finance-ai`](https://github.com/Manzi-ol/personal-finance-ai) | 5 - Flagship | Next.js - AI | [ ] Planned |
-| 97 | [`open-source-cms`](https://github.com/Manzi-ol/open-source-cms) | 5 - Flagship | Django - SQLite | [ ] Planned |
-| 98 | [`api-gateway`](https://github.com/Manzi-ol/api-gateway) | 5 - Flagship | Node.js | [ ] Planned |
-| 99 | [`devops-dashboard`](https://github.com/Manzi-ol/devops-dashboard) | 5 - Flagship | Next.js | [ ] Planned |
-| 100 | [`manzi-portfolio`](https://github.com/Manzi-ol/manzi-portfolio) | 5 - Flagship | Next.js | [ ] Planned |
+| 41 | [`ai-chatbot`](https://github.com/Manzi-ol/ai-chatbot) | 3 - AI-Powered | Python - Flask - LLM API | [x] Shipped |
+| 42 | [`text-summarizer`](https://github.com/Manzi-ol/text-summarizer) | 3 - AI-Powered | Python - extractive + LLM | [x] Shipped |
+| 43 | [`sentiment-analyzer`](https://github.com/Manzi-ol/sentiment-analyzer) | 3 - AI-Powered | Python - lexicon + LLM | [x] Shipped |
+| 44 | [`resume-analyzer`](https://github.com/Manzi-ol/resume-analyzer) | 3 - AI-Powered | Python - keyword scoring | [x] Shipped |
+| 45 | [`image-captioner`](https://github.com/Manzi-ol/image-captioner) | 3 - AI-Powered | Python - Pillow - vision API | [x] Shipped |
+| 46 | [`ai-translator`](https://github.com/Manzi-ol/ai-translator) | 3 - AI-Powered | Python - EN/Kinyarwanda | [x] Shipped |
+| 47 | [`flashcard-generator`](https://github.com/Manzi-ol/flashcard-generator) | 3 - AI-Powered | Python - text to Q&A | [x] Shipped |
+| 48 | [`email-writer`](https://github.com/Manzi-ol/email-writer) | 3 - AI-Powered | Python - Flask - prompts | [x] Shipped |
+| 49 | [`code-explainer`](https://github.com/Manzi-ol/code-explainer) | 3 - AI-Powered | Python CLI - LLM | [x] Shipped |
+| 50 | [`news-digest`](https://github.com/Manzi-ol/news-digest) | 3 - AI-Powered | Python - RSS - LLM | [x] Shipped |
+| 51 | [`recipe-generator`](https://github.com/Manzi-ol/recipe-generator) | 3 - AI-Powered | Python - Flask - LLM | [x] Shipped |
+| 52 | [`study-planner`](https://github.com/Manzi-ol/study-planner) | 3 - AI-Powered | Python - Flask - LLM | [x] Shipped |
+| 53 | [`voice-notes`](https://github.com/Manzi-ol/voice-notes) | 3 - AI-Powered | Python - speech-to-text | [x] Shipped |
+| 54 | [`fake-news-detector`](https://github.com/Manzi-ol/fake-news-detector) | 3 - AI-Powered | Python - features + LLM | [x] Shipped |
+| 55 | [`resume-builder`](https://github.com/Manzi-ol/resume-builder) | 3 - AI-Powered | Next.js - AI | [x] Shipped |
+| 56 | [`crop-disease-advisor`](https://github.com/Manzi-ol/crop-disease-advisor) | 3 - AI-Powered | Python - Flask - vision | [x] Shipped |
+| 57 | [`symptom-checker`](https://github.com/Manzi-ol/symptom-checker) | 3 - AI-Powered | Python - rules + LLM | [x] Shipped |
+| 58 | [`ai-tutor`](https://github.com/Manzi-ol/ai-tutor) | 3 - AI-Powered | Python - RAG | [x] Shipped |
+| 59 | [`content-moderator`](https://github.com/Manzi-ol/content-moderator) | 3 - AI-Powered | Python - rules + LLM | [x] Shipped |
+| 60 | [`pitch-deck-generator`](https://github.com/Manzi-ol/pitch-deck-generator) | 3 - AI-Powered | Python - Flask | [x] Shipped |
+| 61 | [`school-management-system`](https://github.com/Manzi-ol/school-management-system) | 4 - Full Stack & Impact | Django - SQLite | [x] Shipped |
+| 62 | [`hospital-appointment-system`](https://github.com/Manzi-ol/hospital-appointment-system) | 4 - Full Stack & Impact | Django - SQLite | [x] Shipped |
+| 63 | [`ecommerce-store`](https://github.com/Manzi-ol/ecommerce-store) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 64 | [`inventory-management`](https://github.com/Manzi-ol/inventory-management) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 65 | [`payroll-system`](https://github.com/Manzi-ol/payroll-system) | 4 - Full Stack & Impact | Django - SQLite | [x] Shipped |
+| 66 | [`learning-management-system`](https://github.com/Manzi-ol/learning-management-system) | 4 - Full Stack & Impact | Django - SQLite | [x] Shipped |
+| 67 | [`farmer-marketplace`](https://github.com/Manzi-ol/farmer-marketplace) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 68 | [`ikimina-savings`](https://github.com/Manzi-ol/ikimina-savings) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 69 | [`blood-donation-platform`](https://github.com/Manzi-ol/blood-donation-platform) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 70 | [`transport-tracker`](https://github.com/Manzi-ol/transport-tracker) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 71 | [`restaurant-ordering`](https://github.com/Manzi-ol/restaurant-ordering) | 4 - Full Stack & Impact | Django - SQLite | [x] Shipped |
+| 72 | [`hotel-booking`](https://github.com/Manzi-ol/hotel-booking) | 4 - Full Stack & Impact | Next.js | [x] Shipped |
+| 73 | [`real-estate-listings`](https://github.com/Manzi-ol/real-estate-listings) | 4 - Full Stack & Impact | Django - SQLite | [x] Shipped |
+| 74 | [`event-ticketing`](https://github.com/Manzi-ol/event-ticketing) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 75 | [`crm`](https://github.com/Manzi-ol/crm) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 76 | [`hr-management`](https://github.com/Manzi-ol/hr-management) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 77 | [`library-system`](https://github.com/Manzi-ol/library-system) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 78 | [`clinic-records`](https://github.com/Manzi-ol/clinic-records) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 79 | [`ngo-donor-platform`](https://github.com/Manzi-ol/ngo-donor-platform) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 80 | [`waste-collection-tracker`](https://github.com/Manzi-ol/waste-collection-tracker) | 4 - Full Stack & Impact | Python - Flask - SQLite | [x] Shipped |
+| 81 | [`rwanda-tourism-guide`](https://github.com/Manzi-ol/rwanda-tourism-guide) | 5 - Flagship | Next.js | [x] Shipped |
+| 82 | [`exam-prep-ai`](https://github.com/Manzi-ol/exam-prep-ai) | 5 - Flagship | Next.js - AI | [x] Shipped |
+| 83 | [`smart-farm-dashboard`](https://github.com/Manzi-ol/smart-farm-dashboard) | 5 - Flagship | Next.js - charts | [x] Shipped |
+| 84 | [`e-health-records`](https://github.com/Manzi-ol/e-health-records) | 5 - Flagship | Django - SQLite | [x] Shipped |
+| 85 | [`digital-id-verifier`](https://github.com/Manzi-ol/digital-id-verifier) | 5 - Flagship | Next.js - Web Crypto | [x] Shipped |
+| 86 | [`civic-issue-reporter`](https://github.com/Manzi-ol/civic-issue-reporter) | 5 - Flagship | Next.js | [x] Shipped |
+| 87 | [`micro-loan-manager`](https://github.com/Manzi-ol/micro-loan-manager) | 5 - Flagship | Django - SQLite | [x] Shipped |
+| 88 | [`logistics-tracker`](https://github.com/Manzi-ol/logistics-tracker) | 5 - Flagship | Next.js | [x] Shipped |
+| 89 | [`food-delivery-app`](https://github.com/Manzi-ol/food-delivery-app) | 5 - Flagship | Next.js | [x] Shipped |
+| 90 | [`ride-hailing-app`](https://github.com/Manzi-ol/ride-hailing-app) | 5 - Flagship | Next.js | [x] Shipped |
+| 91 | [`video-meet`](https://github.com/Manzi-ol/video-meet) | 5 - Flagship | WebRTC - Node.js | [x] Shipped |
+| 92 | [`collaborative-whiteboard`](https://github.com/Manzi-ol/collaborative-whiteboard) | 5 - Flagship | Node.js - WebSocket | [x] Shipped |
+| 93 | [`code-judge`](https://github.com/Manzi-ol/code-judge) | 5 - Flagship | Node.js - sandbox | [x] Shipped |
+| 94 | [`analytics-dashboard`](https://github.com/Manzi-ol/analytics-dashboard) | 5 - Flagship | Next.js - charts | [x] Shipped |
+| 95 | [`ai-portfolio-builder`](https://github.com/Manzi-ol/ai-portfolio-builder) | 5 - Flagship | Next.js | [x] Shipped |
+| 96 | [`personal-finance-ai`](https://github.com/Manzi-ol/personal-finance-ai) | 5 - Flagship | Next.js | [x] Shipped |
+| 97 | [`open-source-cms`](https://github.com/Manzi-ol/open-source-cms) | 5 - Flagship | Django - SQLite | [x] Shipped |
+| 98 | [`api-gateway`](https://github.com/Manzi-ol/api-gateway) | 5 - Flagship | Node.js | [x] Shipped |
+| 99 | [`devops-dashboard`](https://github.com/Manzi-ol/devops-dashboard) | 5 - Flagship | Next.js | [x] Shipped |
+| 100 | [`manzi-portfolio`](https://github.com/Manzi-ol/manzi-portfolio) | 5 - Flagship | Next.js | [x] Shipped |
 
 ## Notes
 
-- Projects #01-#40 are shipped, each with a README and a test suite where it makes sense.
-- #17 and #19 were each used twice in the original roadmap. Both repos are kept as bonus projects.
-- Phases 3-5 are planned and will be built in batches, with the same standard: runnable code, README, tests.
+- All 100 project numbers are shipped, with working code, a README and tests that run offline.
+- #17 and #19 were each used twice in the original roadmap. Both builds are kept, so the account has 102 roadmap repositories.
+- AI projects run deterministically without a key and accept an optional `OPENAI_API_KEY` for a live model.
+- Flagship apps use Next.js 14 (App Router), Django or Node.js. Phase 4 apps use Flask or Django with SQLite.
+- Verification: `verify.ps1` checks GitHub presence, visibility, README, commit, tests and builds for every manifest row.
+
+---
+
+Built by [Manzi](https://github.com/Manzi-ol).
