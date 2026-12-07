@@ -16,7 +16,7 @@
 
 ## About
 
-I'm Manzi, a computer science student at the University of Rwanda in Kigali.
+I'm Manzi, a computer Engineering student at the University of Rwanda in Kigali.
 I build small, complete products: working code, passing tests and a README that
 explains how to run everything. This profile is the home of my **100 projects
 roadmap**.
